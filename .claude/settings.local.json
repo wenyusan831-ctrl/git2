@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "WebSearch",
+      "WebFetch(domain:gitcode.csdn.net)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(curl -s --connect-timeout 3 http://127.0.0.1:7890)",
+      "Bash(curl -s --connect-timeout 3 http://127.0.0.1:1080)",
+      "Bash(curl -s --connect-timeout 3 http://127.0.0.1:10809)",
+      "Bash(curl -s --connect-timeout 3 http://127.0.0.1:15721)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
